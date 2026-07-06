@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+chest_xray/
+vit-pneumonia-model/
+vit-pneumonia-model-best/
+tmp_baseline/
